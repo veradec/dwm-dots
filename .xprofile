@@ -1,0 +1,3 @@
+slstatus &
+nitrogen --restore & 
+podman start myjellyfin &
